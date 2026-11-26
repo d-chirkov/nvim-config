@@ -36,6 +36,14 @@ return {
 			root_markers = { ".git", "Cargo.toml" },
 		})
 
+		vim.lsp.config("ty", {
+			init_options = {
+				experimental = {
+					useUv = "scripts",
+				},
+			},
+		})
+
 		vim.lsp.config("lua_ls", {
 			settings = {
 				Lua = {

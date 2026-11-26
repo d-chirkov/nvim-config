@@ -90,10 +90,9 @@ return {
 			sort_by = "case_sensitive",
 			sync_root_with_cwd = true,
 			respect_buf_cwd = true,
-			-- Git status blocks the first open in large repositories.
-		git = {
-			enable = false,
-		},
+			git = {
+				enable = true,
+			},
 			on_attach = on_attach,
 			view = {
 				centralize_selection = true,
